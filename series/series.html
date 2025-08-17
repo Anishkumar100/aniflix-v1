@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone Series</title>
+
+  <link rel="stylesheet" href="/series/series.css">
+
+ 
+</head>
+
+<body>
+  <header>
+    
+    <nav class="nav">
+      <div class="container">
+          <div class="logo">
+              <a href="/dashboard/dashboard.html">ANIFLIX</a>
+          </div>
+          <div id="mainListDiv" class="main_list">
+              <ul class="navlinks">
+                  <li><a href="/dashboard/dashboard.html">Movies</a></li>
+                  <li><a href="./series.html">Series</a></li>
+                  <li><a href="https://anishkumarversion1.netlify.app/" target="_blank">Portfolio</a></li>
+                  <li><a href="/about/about.html">About</a></li>
+              </ul>
+          </div>
+          <span class="navTrigger">
+              <i></i>
+              <i></i>
+              <i></i>
+          </span>
+      </div>
+  </nav>
+
+  </header>
+
+
+  <main>
+    <div class="featured">
+      <h2>BREAKING BAD</h2>
+      <div class="featured-buttons">
+        <button class="button-play"><i class="fas fa-play"></i> Play</button>
+        <button>My List</button>
+      </div>
+      <div class="featured-description">
+        Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.
+      </div>
+    </div>
+
+
+<!--List Of series available-->
+<div class="netflix-originals">
+  <div class="original-header">
+    <h2>On The Air</h2>
+  </div>
+
+  <div id="onTheAir"  class="series">
+  <!--onTheAir series list created here  1st api-->
+  </div>
+
+</div>
+
+<br>
+    <div class="series">
+      <div class="series-header">
+        <h2>Airing Today</h2>
+      </div>
+      <div id="airingToday" class="series-container">
+<!--2nd API-->
+      </div>
+<br>
+
+      <div class="series-header">
+        <h2>Popular Series</h2>
+      </div>
+<!--3rd API-->
+      <div id="popular" class="series-container">
+        <!--Popular series list created over here-->
+      </div>
+      <br>
+
+      <div class="series-header">
+        <h2>Top Rated</h2>
+      </div>
+<!--4th API-->
+      <div id="top_rated" class="series-container">
+        <!--Top Rated series List created over Here-->
+      </div>
+      
+    </div>
+  </main>
+
+<br>
+  <!--List end-->
+
+
+ 
+
+</body>
+<script src="/series/series.js"></script>
+<script src="/series/nav.js"></script>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+ 
+  <link rel="stylesheet" href="dashboard.css">
+
+ 
+</head>
+
+<body>
+  <header>
+    
+    <nav class="nav">
+      <div class="container">
+          <div class="logo">
+              <a href="/dashboard/dashboard.html">ANIFLIX</a>
+          </div>
+          <div id="mainListDiv" class="main_list">
+              <ul class="navlinks">
+                  <li><a href="./dashboard.html">Movies</a></li>
+                  <li><a href="/series/series.html">Series</a></li>
+                  <li><a href="https://anishkumarversion1.netlify.app/" target="_blank">Portfolio</a></li>
+                  <li><a href="/about/about.html">About</a></li>
+              </ul>
+          </div>
+          <span class="navTrigger">
+              <i></i>
+              <i></i>
+              <i></i>
+          </span>
+      </div>
+  </nav>
+
+  </header>
+
+
+  <main>
+    <div class="featured">
+      <h2>THE GOOD,THE BAD AND THE UGLY</h2>
+      <div class="featured-buttons">
+        <button class="button-play"><i class="fas fa-play"></i> Play</button>
+        <button>My List</button>
+      </div>
+      <div class="featured-description">
+        While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.
+      </div>
+    </div>
+    <br>
+    <div class="netflix-originals">
+      <div class="original-header">
+        <h2>Upcoming Movies</h2>
+      </div>
+
+      <div id="upcoming"  class="movies-container">
+      <!--upcoming movies list created here  1st api-->
+      </div>
+
+    </div>
+<br>
+    <div class="movies">
+      <div class="movies-header">
+        <h2>Popular Movies</h2>
+      </div>
+      <div id="popular" class="movies-container">
+<!--2nd api-->
+      </div>
+<br>
+      <div class="movies-header">
+        <h2>Trending Now</h2>
+      </div>
+<!--3rd API-->
+      <div id="trending" class="movies-container">
+        <!--Trending movies list created over here-->
+      </div>
+      <br>
+      <div class="movies-header">
+        <h2>Top Rated</h2>
+      </div>
+<!--4th API-->
+      <div id="top_rated" class="movies-container">
+        <!--Top Rated Movies List created over Here-->
+      </div>
+      
+    </div>
+  </main>
+
+ 
+<br>
+
+  <script src="dashboard.js"></script>
+</body>
+
+<script src="nav.js"></script>
+</html>

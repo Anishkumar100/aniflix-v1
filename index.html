@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Aniflix</title>
+    <link rel="icon" href="aniflixLogo.svg"/>
+    <!-- Using a stable version of the Spline runtime -->
+    <script type="module" src="https://unpkg.com/@splinetool/runtime@1.7.2/build/runtime.js"></script>
+    <style>
+        /* Basic styles to ensure proper layout */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Prevents scrollbars */
+            background-color: #000; /* A dark background is good for Spline */
+        }
+
+        /* Canvas should be a fullscreen background layer */
+        #canvas3d {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1; /* Behind the content */
+        }
+
+        /* Your content should be on a layer above the canvas */
+        #reality {
+            position: relative;
+            z-index: 2; /* In front of the canvas */
+            display: flex;
+            flex-direction: column;
+            /* MODIFICATION: Pushes content to the bottom */
+            justify-content: flex-end; 
+            align-items: center;
+            height: 100vh;
+            color: white;
+            text-align: center;
+            font-family: sans-serif;
+            pointer-events: none;
+            /* MODIFICATION: Set initial state for animation */
+            opacity: 0;
+            transform: translateY(40px);
+            /* MODIFICATION: Apply the animation with a 3s delay */
+            animation: fadeInUp 1.5s ease-out 3s forwards;
+            padding-bottom: 10vh; /* Pushes the button up from the very bottom */
+        }
+        
+        /* MODIFICATION: Keyframe animation for the pop-up effect */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Re-enable clicks on the button and link */
+        #reality > a {
+            pointer-events: auto;
+        }
+
+        #exploreBtn {
+            font-size: 1.2rem;
+            padding: 1rem 2rem;
+            margin-top: 1.5rem;
+            border: 2px solid white;
+            background-color: transparent;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #exploreBtn:hover {
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- This canvas will be used by Spline -->
+    <canvas id="canvas3d"></canvas>
+
+    <!-- This is your content that appears on top -->
+    <div id="reality">
+       <a href="./dashboard/dashboard.html" target="_self"> 
+        <button id="exploreBtn">EXPLORE</button></a>
+    </div>
+
+    <!-- The JavaScript to initialize Spline -->
+    <script type="module">
+        import { Application } from 'https://unpkg.com/@splinetool/runtime@1.7.2/build/runtime.js';
+
+        const canvas = document.getElementById('canvas3d');
+        const app = new Application(canvas);
+        
+        // This now uses your correct Spline scene URL.
+        app.load('https://prod.spline.design/wMmuY9DUyPdg9XhJ/scene.splinecode');
+    </script>
+</body>
+</html>
